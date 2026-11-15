@@ -33,7 +33,13 @@ Aplicação em desenvolvimento para registro e consulta de viagens e despesas de
 
 ## Certificações e cursos
 
-[Consultar certificados](https://github.com/servicesn2019-code/Personal/tree/main/certificacoes) — seção em preparação; documentos serão adicionados em breve.
+| Certificação | Instituição | Emissão | Comprovante |
+| --- | --- | --- | --- |
+| Certified Scrum Product Owner® (CSPO) | Scrum Alliance | 02/08/2014 | [Visualizar certificado](https://github.com/servicesn2019-code/Personal/blob/main/certificacoes/CSPO_Scrum_Alliance_2014.pdf) |
+
+Registro histórico: o documento CSPO indica validade até 02/08/2016; renovação atual não comprovada.
+
+[Consultar todos os certificados](https://github.com/servicesn2019-code/Personal/tree/main/certificacoes)
 
 ## Contato
 
