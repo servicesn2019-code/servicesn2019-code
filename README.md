@@ -1,0 +1,40 @@
+<img src="assets/N-Services.jpg" alt="Logo N-Services" width="160" />
+
+# Olá, sou Armand Marques F
+
+**Desenvolvedor FullStack · Aplicações web para gestão de negócios**
+
+Desenvolvo projetos que conectam necessidades de negócio, interfaces e organização de dados. Meu trabalho inclui levantamento de requisitos, modelagem, documentação técnica e desenvolvimento de aplicações web.
+
+Sou proprietário da marca **N-Services**, nome previsto para uma futura empresa de tecnologia digital e robótica, atualmente em fase de estudos e planejamento.
+
+## Projeto em destaque
+
+### [Folha de Viagem — estudo de caso](https://github.com/servicesn2019-code/Folha-de-Viagem-Portfolio)
+
+Aplicação em desenvolvimento para registro e consulta de viagens e despesas de frotas rodoviárias.
+
+- **Tecnologias utilizadas na base:** Next.js, React, TypeScript e Tailwind CSS.
+- **Trabalho realizado:** estrutura do projeto, interface inicial, documentação de requisitos e estudos de modelagem de dados.
+- **Próximas entregas:** persistência de dados, APIs, permissões e fluxos completos de operação.
+
+[Abrir apresentação técnica e amostra de código](https://github.com/servicesn2019-code/Folha-de-Viagem-Portfolio)
+
+## Como organizo meu trabalho
+
+- Entendimento do problema e definição de requisitos.
+- Organização do desenvolvimento e versionamento com Git.
+- Documentação das decisões e do estágio de cada entrega.
+- Evolução por etapas, distinguindo funcionalidades implementadas de propostas.
+
+## Currículos
+
+[Português](https://github.com/servicesn2019-code/Personal/blob/main/CV_Armand_Marques_Filho_PT-PT.pdf) · [Español](https://github.com/servicesn2019-code/Personal/blob/main/CV_Armand_Marques_Filho_ES.pdf) · [English](https://github.com/servicesn2019-code/Personal/blob/main/CV_Armand_Marques_Filho_EN.pdf)
+
+## Contato
+
+[servicesn2019@gmail.com](mailto:servicesn2019@gmail.com) · Tui, Galícia, Espanha
+
+---
+
+Os projetos apresentados têm seu estágio indicado nos respectivos repositórios. A documentação pública foi selecionada para apresentação profissional; os materiais internos permanecem privados.
