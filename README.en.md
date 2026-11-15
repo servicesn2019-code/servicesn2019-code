@@ -20,7 +20,7 @@ An application under development for recording and reviewing journeys and expens
 - **Work completed:** project structure, initial interface, requirements documentation and data modelling studies.
 - **Next steps:** data persistence, APIs, permissions and complete operational workflows.
 
-[View the technical presentation and code sample](https://github.com/servicesn2019-code/Folha-de-Viagem-Portfolio/blob/main/README.en.md)
+[View the technical presentation and prototype](https://github.com/servicesn2019-code/Folha-de-Viagem-Portfolio/blob/main/README.en.md)
 
 ## How I organise my work
 

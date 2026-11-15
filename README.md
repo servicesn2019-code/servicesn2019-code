@@ -20,7 +20,7 @@ Aplicação em desenvolvimento para registro e consulta de viagens e despesas de
 - **Trabalho realizado:** estrutura do projeto, interface inicial, documentação de requisitos e estudos de modelagem de dados.
 - **Próximas entregas:** persistência de dados, APIs, permissões e fluxos completos de operação.
 
-[Abrir apresentação técnica e amostra de código](https://github.com/servicesn2019-code/Folha-de-Viagem-Portfolio)
+[Abrir apresentação técnica e protótipo](https://github.com/servicesn2019-code/Folha-de-Viagem-Portfolio)
 
 ## Como organizo meu trabalho
 

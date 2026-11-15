@@ -20,7 +20,7 @@ Aplicación en desarrollo para registrar y consultar viajes y gastos de flotas d
 - **Trabajo realizado:** estructura del proyecto, interfaz inicial, documentación de requisitos y estudios de modelado de datos.
 - **Próximas entregas:** persistencia de datos, API, permisos y flujos operativos completos.
 
-[Ver la presentación técnica y la muestra de código](https://github.com/servicesn2019-code/Folha-de-Viagem-Portfolio/blob/main/README.es.md)
+[Ver la presentación técnica y el prototipo](https://github.com/servicesn2019-code/Folha-de-Viagem-Portfolio/blob/main/README.es.md)
 
 ## Cómo organizo mi trabajo
 
