@@ -31,6 +31,10 @@ Aplicação em desenvolvimento para registro e consulta de viagens e despesas de
 
 [Português](https://github.com/servicesn2019-code/Personal/blob/main/CV_Armand_Marques_Filho_PT-PT.pdf) · [Español](https://github.com/servicesn2019-code/Personal/blob/main/CV_Armand_Marques_Filho_ES.pdf) · [English](https://github.com/servicesn2019-code/Personal/blob/main/CV_Armand_Marques_Filho_EN.pdf)
 
+## Certificações e cursos
+
+[Consultar certificados](https://github.com/servicesn2019-code/Personal/tree/main/certificacoes) — seção em preparação; documentos serão adicionados em breve.
+
 ## Contato
 
 [servicesn2019@gmail.com](mailto:servicesn2019@gmail.com) · Tui, Galícia, Espanha
