@@ -24,7 +24,7 @@ Aplicação em desenvolvimento para registro e consulta de viagens e despesas de
 
 - Entendimento do problema e definição de requisitos.
 - Organização do desenvolvimento e versionamento com Git.
-- Documentação das decisões e do estágio de cada entrega.
+- Documentação das decisões técnicas, planejamento por sprints e acompanhamento das entregas, com organização orientada ao Scrum.
 - Evolução por etapas, distinguindo funcionalidades implementadas de propostas.
 
 ## Currículos
