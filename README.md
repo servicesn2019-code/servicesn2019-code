@@ -37,6 +37,7 @@ Aplicação em desenvolvimento para registro e consulta de viagens e despesas de
 | --- | --- | --- | --- |
 | Certified Scrum Product Owner® (CSPO) | Scrum Alliance | 02/08/2014 | [Visualizar certificado](https://github.com/servicesn2019-code/Personal/blob/main/certificacoes/CSPO_Scrum_Alliance_2014.pdf) |
 | IBM Certified Solution Designer — Rational Unified Process v7.0 | IBM | 31/08/2009 | [Visualizar certificado](https://github.com/servicesn2019-code/Personal/blob/main/certificacoes/IBM_Solution_Designer_RUP_v7_2009.pdf) |
+| Certified Professional for Requirements Engineering — Foundation Level (CPRE) | IBQTS / padrão IREB | 19/11/2014 (documento) | [Visualizar certificado](https://github.com/servicesn2019-code/Personal/blob/main/certificacoes/CPRE_Foundation_Level_2014.pdf) |
 
 Registro histórico: o documento CSPO indica validade até 02/08/2016; renovação atual não comprovada.
 
