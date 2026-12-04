@@ -22,6 +22,12 @@ Aplicação em desenvolvimento para registro e consulta de viagens e despesas de
 
 [Abrir apresentação técnica e protótipo](https://github.com/servicesn2019-code/Folha-de-Viagem-Portfolio)
 
+### Vila Verde com Voz — PWA
+
+Demonstração de uma aplicação web instalável para consultar modalidades, clubes e locais de prática desportiva no concelho de Vila Verde.
+
+[Abrir PWA](https://servicesn2019-code.github.io/Vila-Verde-com-Voz-PWA/) · [Ver código](https://github.com/servicesn2019-code/Vila-Verde-com-Voz-PWA)
+
 ## Como organizo meu trabalho
 
 - Entendimento do problema e definição de requisitos.
