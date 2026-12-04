@@ -22,6 +22,12 @@ Aplicación en desarrollo para registrar y consultar viajes y gastos de flotas d
 
 [Ver la presentación técnica y el prototipo](https://github.com/servicesn2019-code/Folha-de-Viagem-Portfolio/blob/main/README.es.md)
 
+### Vila Verde com Voz — PWA
+
+Demostración de una aplicación web instalable para consultar deportes, clubes e instalaciones deportivas del municipio de Vila Verde.
+
+[Abrir la PWA](https://servicesn2019-code.github.io/Vila-Verde-com-Voz-PWA/) · [Ver código](https://github.com/servicesn2019-code/Vila-Verde-com-Voz-PWA)
+
 ## Cómo organizo mi trabajo
 
 - Comprensión del problema y definición de requisitos.
