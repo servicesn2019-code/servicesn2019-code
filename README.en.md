@@ -22,6 +22,12 @@ An application under development for recording and reviewing journeys and expens
 
 [View the technical presentation and prototype](https://github.com/servicesn2019-code/Folha-de-Viagem-Portfolio/blob/main/README.en.md)
 
+### Vila Verde com Voz — PWA
+
+An installable web app demo for exploring sports, clubs and venues in the municipality of Vila Verde.
+
+[Open the PWA](https://servicesn2019-code.github.io/Vila-Verde-com-Voz-PWA/) · [View source](https://github.com/servicesn2019-code/Vila-Verde-com-Voz-PWA)
+
 ## How I organise my work
 
 - Understanding the problem and defining requirements.
